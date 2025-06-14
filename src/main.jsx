@@ -9,19 +9,22 @@ import Hero from './components/Hero';
 import FeaturedRooms from './components/FeaturedRooms';
 import Events from './components/Events';
 import Menu from './components/Menu';
-import Contact from './components/Contact';
+import Contact from './components/Contact'; 
 import Footer from './components/Footer';
 
-import RoomsPage from './components/RoomsPage';
-import EventsPage from './components/EventsPage';
-import MenuPage from './components/MenuPage';
-import BookingPage from './components/BookingPage';
+import RoomsPage from './Pages/RoomsPage';
+import EventsPage from './Pages/EventsPage';
+import MenuPage from './Pages/MenuPage';
+import BookingPage from './Pages/BookingPage';
+import ScrollToTop from './components/ScrollToTop'; 
+
 
 const App = () => {
   const [lang, setLang] = useState('en');
 
   return (
     <Router>
+      <ScrollToTop /> {/* ✅ Scroll to top on route change */}
       <Navbar lang={lang} setLang={setLang} />
       <Routes>
         <Route

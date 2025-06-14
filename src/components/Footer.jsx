@@ -22,7 +22,7 @@ export default function Footer({ lang }) {
     <footer className="bg-gray-900 text-white py-10">
       <div className="max-w-7xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center gap-6">
         {/* Logo or Name */}
-        <div className="text-2xl font-bold">SogoHotel</div>
+        <div className="text-2xl font-bold">Hotel Kercova</div>
 
         {/* Navigation Links */}
         <ul className="flex space-x-6 text-sm">
@@ -41,7 +41,7 @@ export default function Footer({ lang }) {
       </div>
 
       <div className="text-center text-sm mt-6 text-gray-400">
-        &copy; {new Date().getFullYear()} SogoHotel. {copyright}
+        &copy; {new Date().getFullYear()} Hotel Kercova {copyright}
       </div>
     </footer>
   );

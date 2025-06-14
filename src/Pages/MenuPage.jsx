@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
+import heroImage from '../Images/restaurant.jpg'; 
 
 const menuCategories = [
   {
@@ -101,8 +102,10 @@ export default function MenuPage({ lang }) {
 
   return (
     <>
-      <div className="relative h-64 md:h-96 w-full">
-        <img src="/menu-banner.jpg" alt="Menu Banner" className="w-full h-full object-cover" />
+      <div
+              className="relative h-screen w-full bg-center bg-center"
+              style={{ backgroundImage: `url(${heroImage})` }}
+            >
         <div className="absolute inset-0 bg-black/40 flex items-center justify-center">
           <h1 className="text-white text-4xl md:text-5xl font-bold">{heading[lang]}</h1>
         </div>

@@ -74,7 +74,7 @@ export default function Contact({ lang }) {
             title="Google Map"
             className="w-full h-80 rounded border"
             loading="lazy"
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2886.719790902705!2d-79.38684778433095!3d43.65322637912167!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x882b34d7b2f7b999%3A0xf00f0c0c0!2sDowntown%20Toronto!5e0!3m2!1sen!2sca!4v1686142918721!5m2!1sen!2sca"
+           src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2950.12345!2d20.95826!3d41.50992!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1356e33a8c48e0e3%3A0x1234567890abcdef!2sHotel%20Kicevo%20(Rudni%C4%8Dka%2010)!5e0!3m2!1sen!2smk!4v1687001234567!5m2!1sen!2smk"
             allowFullScreen=""
             referrerPolicy="no-referrer-when-downgrade"
           ></iframe>

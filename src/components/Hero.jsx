@@ -1,24 +1,25 @@
-export default function Hero() {
-  return (
-    <section
-      id="home"
-      className="h-screen bg-cover bg-center relative"
-      style={{ backgroundImage: "url('/hero.jpg')" }}
-    >
-      <div className="absolute inset-0 bg-black bg-opacity-50"></div>
-      <div className="relative z-10 flex flex-col justify-center items-center h-full text-white text-center px-4">
-        <h2 className="text-4xl md:text-6xl font-bold mb-4">
-          Welcome to Sogo Hotel
-        </h2>
-        <p className="mb-8 max-w-xl">
-          Experience luxury and comfort with top-class service.
-        </p>
-        <a
-          href="#rooms"
-          className="bg-yellow-500 text-black px-6 py-3 rounded-lg font-semibold hover:bg-yellow-400"
+import { motion } from 'framer-motion';
+import heroImage from '../Images/Hotel.jpg'
+
+export default function Hero({ lang }) {
+  return (<section
+  className="h-screen bg-cover bg-center relative"
+  style={{ backgroundImage: `url(${heroImage})` }}
+>
+      <div className="absolute inset-0 bg-black/50 flex items-center justify-center">
+        <motion.div
+          initial={{ opacity: 0, y: 40 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.8 }}
+          className="text-center text-white"
         >
-          Book a Room
-        </a>
+          <h1 className="text-4xl md:text-6xl font-bold mb-4">
+            {lang === 'en' ? 'Welcome to Hotel Kicevo' : lang === 'al' ? 'Mirësevini në Hotel Kicevo' : 'Добредојдовте во Хотел Кичево'}
+          </h1>
+          <p className="text-lg md:text-xl">
+            {lang === 'en' ? 'Experience comfort and luxury.' : lang === 'al' ? 'Përjetoni rehati dhe lukso.' : 'Доживејте удобност и луксуз.'}
+          </p>
+        </motion.div>
       </div>
     </section>
   );

@@ -1,7 +1,8 @@
+// Navbar.jsx
 import { useState } from "react";
 import { FaBars } from "react-icons/fa";
 import LanguageSelector from "./LanguageSelector";
-import { NavLink } from 'react-router-dom';
+import { NavLink, Link } from 'react-router-dom';
 
 export default function Navbar({ lang, setLang }) {
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -25,18 +26,24 @@ export default function Navbar({ lang, setLang }) {
       <NavLink to="/menu" className={linkClass} onClick={() => setMobileOpen(false)}>
         {lang === 'en' ? 'Menu' : lang === 'al' ? 'Menu' : 'Мени'}
       </NavLink>
-      <a href="#contact" className="hover:text-yellow-500 transition" onClick={() => setMobileOpen(false)}>
+      <NavLink
+        to="/#contact"
+        className="hover:text-yellow-500 transition"
+        onClick={() => setMobileOpen(false)}
+      >
         {lang === 'en' ? 'Contact' : lang === 'al' ? 'Kontakti' : 'Контакт'}
-      </a>
+      </NavLink>
     </>
   );
 
   return (
     <header className="fixed top-0 left-0 w-full bg-white shadow z-50">
       <div className="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between">
-        <h1 className="text-2xl font-bold">Hotel Kicevo</h1>
+        <Link to="/" className="flex items-center space-x-2 text-black" onClick={() => setMobileOpen(false)}>
+          <img src="/logo.png" alt="Logo" className="h-8 w-8 object-contain" />
+          <span className="text-2xl font-bold">Hotel Kicevo</span>
+        </Link>
 
-        {/* Desktop Nav */}
         <nav className="hidden md:flex space-x-6 font-medium items-center">
           {links}
           <NavLink
@@ -45,10 +52,9 @@ export default function Navbar({ lang, setLang }) {
           >
             {lang === 'en' ? 'Book Now' : lang === 'al' ? 'Rezervo Tani' : 'Резервирај Сега'}
           </NavLink>
-          <LanguageSelector lang={lang} setLang={setLang} /> {/* ✅ Added here */}
+          <LanguageSelector lang={lang} setLang={setLang} />
         </nav>
 
-        {/* Mobile Controls */}
         <div className="md:hidden flex items-center space-x-4">
           <LanguageSelector lang={lang} setLang={setLang} />
           <button onClick={() => setMobileOpen(!mobileOpen)} className="text-2xl">
@@ -57,7 +63,6 @@ export default function Navbar({ lang, setLang }) {
         </div>
       </div>
 
-      {/* Mobile Menu */}
       {mobileOpen && (
         <div className="md:hidden px-4 pb-4 space-y-4 flex flex-col bg-white shadow">
           {links}

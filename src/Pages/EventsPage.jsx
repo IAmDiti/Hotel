@@ -1,10 +1,15 @@
 import React from 'react';
 import { motion } from 'framer-motion';
+import event1 from '../Images/weding.jpg'
+import event2 from '../Images/conference.jpg'
+import event3 from '../Images/birthdays.jpg'
+import heroImage from '../Images/Events.jpg'
+
 
 const events = [
   {
     title: { en: 'Wedding Celebrations', al: 'Dasma', mk: 'Свадби' },
-    image: '/event1.jpg',
+    image: event1,
     desc: {
       en: 'Make your special day unforgettable with our luxury wedding packages.',
       al: 'Bëje ditën tënde të veçantë të paharrueshme me paketat tona luksoze për dasma.',
@@ -13,7 +18,7 @@ const events = [
   },
   {
     title: { en: 'Business Conferences', al: 'Konferenca Biznesi', mk: 'Бизнис Конференции' },
-    image: '/event2.jpg',
+    image: event2,
     desc: {
       en: 'Host your next conference in our professional and fully equipped halls.',
       al: 'Mbani konferencën tuaj të ardhshme në sallat tona profesionale dhe të pajisura plotësisht.',
@@ -22,7 +27,7 @@ const events = [
   },
   {
     title: { en: 'Private Celebrations', al: 'Festa Private', mk: 'Приватни Прослави' },
-    image: '/event3.jpg',
+    image: event3,
     desc: {
       en: 'Enjoy birthdays, anniversaries, and more in style and comfort.',
       al: 'Shijoni ditëlindjet, përvjetorët dhe më shumë me stil dhe rehati.',
@@ -46,8 +51,10 @@ export default function EventsPage({ lang }) {
 
   return (
     <>
-      <div className="relative h-64 md:h-96 w-full">
-        <img src="/events-banner.jpg" alt="Events Banner" className="w-full h-full object-cover" />
+      <div
+              className="relative h-screen w-full bg-center bg-center"
+              style={{ backgroundImage: `url(${heroImage})` }}
+            >
         <div className="absolute inset-0 bg-black/40 flex items-center justify-center">
           <h1 className="text-white text-4xl md:text-5xl font-bold">{heading[lang]}</h1>
         </div>
