@@ -16,6 +16,8 @@ import RoomsPage from './Pages/RoomsPage';
 import EventsPage from './Pages/EventsPage';
 import MenuPage from './Pages/MenuPage';
 import BookingPage from './Pages/BookingPage';
+import ReceptionPage from './Pages/ReceptionPage';
+import CheckoutPage from './Pages/CheckoutPage';
 import ScrollToTop from './components/ScrollToTop'; 
 
 
@@ -43,6 +45,8 @@ const App = () => {
         <Route path="/events" element={<EventsPage lang={lang} />} />
         <Route path="/menu" element={<MenuPage lang={lang} />} />
         <Route path="/booking" element={<BookingPage lang={lang} />} />
+        <Route path="/reception" element={<ReceptionPage lang={lang} />} />
+        <Route path="/checkout" element={<CheckoutPage lang={lang} />} />
       </Routes>
       <Footer lang={lang} />
     </Router>
